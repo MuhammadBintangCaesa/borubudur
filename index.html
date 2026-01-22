@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Candi Borobudur</title>
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body {
+      scroll-behavior: smooth;
+      font-family: 'Segoe UI', sans-serif;
+      overflow-x: hidden;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    header img { height: 50px; }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .nav-links li a:hover {
+      background-color: #ffc107;
+      color: black;
+    }
+
+    section {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 100px 20px 60px;
+      text-align: center;
+    }
+
+    #home {
+      background: url("images/backgroundutama.jpg") no-repeat center center/cover;
+      color: white;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+      flex-direction: column;
+    }
+
+    #home h1 { font-size: 3rem; padding: 20px; border-radius: 50px; }
+    #home p { font-size: 1.3rem; margin-top: 20px; }
+
+    .btn-jelajahi {
+      margin-top: 30px;
+      padding: 12px 30px;
+      font-size: 1.2rem;
+      border: none;
+      background-color: #ffc107;
+      color: black;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    .btn-jelajahi:hover {
+      background-color: #e0a800;
+      color: white;
+    }
+
+    #destinasi {
+      background: linear-gradient(45deg, #fff3f3, #ffe0e0);
+      flex-direction: column;
+    }
+
+    .destinasi-container {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 40px;
+    }
+
+    .destinasi-card {
+      width: 300px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      padding-bottom: 15px;
+    }
+
+    .destinasi-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .destinasi-card h5 {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .destinasi-card p {
+      padding: 0 10px;
+      font-size: 0.9rem;
+    }
+
+    .aktivitas-detail {
+      display: none;
+      text-align: left;
+      padding: 0 15px;
+      font-size: 0.9rem;
+    }
+
+    #about {
+      background: linear-gradient(90deg, #e0f7ff, #f2faff);
+      flex-direction: column;
+    }
+
+    #contact {
+      background: linear-gradient(135deg, #fff3cd, #ffe58f);
+      flex-direction: column;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="images/candi borobudur.avif" alt="Logo Borobudur" />
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#destinasi">Destination</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <section id="home">
+    <h1>Selamat Datang di Candi Borobudur</h1>
+    <p>Wisata sejarah & spiritual yang mendunia di jantung Jawa Tengah</p>
+    <a href="#destinasi" class="btn-jelajahi">Jelajahi Sekarang</a>
+  </section>
+
+  <section id="destinasi">
+    <div>
+      <h2 class="text-danger">Daftar Destinasi Wisata</h2>
+      <p style="max-width: 800px; margin: 20px auto;">
+        Nikmati beragam tempat menarik di sekitar Candi Borobudur yang menawarkan keindahan alam, nilai sejarah, serta pengalaman budaya yang otentik.
+      </p>
+
+      <div class="destinasi-container">
+
+        <!-- Candi Borobudur -->
+        <div class="destinasi-card">
+          <img src="images/borobudurtemp.jpg" alt="Candi Borobudur" />
+          <h5>Candi Borobudur</h5>
+          <p>Candi utama dengan struktur megah dan pemandangan spektakuler.</p>
+          <ul>
+            <li>Area meditasi dan spiritual</li>
+            <li>Pemandu wisata profesional</li>
+            <li>Toilet & Mushola</li>
+          </ul>
+          <button class="btn btn-sm btn-warning toggle-aktivitas" data-id="borobudur">Lihat Aktivitas</button>
+          <div class="aktivitas-detail" id="aktivitas-borobudur">
+            <ul>
+              <li>Berjalan mengelilingi tiga tingkat utama sambil merenung</li>
+              <li>Menikmati keheningan pagi dari sisi timur candi</li>
+              <li>Meditasi di zona spiritual</li>
+              <li>Tur sejarah dari pemandu bersertifikat</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Sunrise View -->
+        <div class="destinasi-card">
+          <img src="images/sunriseborobudur.jpg" alt="Sunrise View" />
+          <h5>Sunrise View</h5>
+          <p>Spot favorit untuk menikmati matahari terbit dari puncak candi.</p>
+          <ul>
+            <li>Tiket khusus sunrise</li>
+            <li>Kamera & tripod diperbolehkan</li>
+            <li>Minuman hangat di area tunggu</li>
+          </ul>
+          <button class="btn btn-sm btn-warning toggle-aktivitas" data-id="sunrise">Lihat Aktivitas</button>
+          <div class="aktivitas-detail" id="aktivitas-sunrise">
+            <ul>
+              <li>Berfoto dengan latar siluet candi & gunung</li>
+              <li>Menikmati suasana pagi dengan minuman hangat</li>
+              <li>Tur singkat sejarah sebelum jam buka umum</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Museum Borobudur -->
+        <div class="destinasi-card">
+          <img src="images/museumborobudur.jpg" alt="Museum Borobudur" />
+          <h5>Museum Borobudur</h5>
+          <p>Menampilkan artefak dan sejarah pembangunan Candi Borobudur.</p>
+          <ul>
+            <li>Ruang AC & bersih</li>
+            <li>Informasi dalam beberapa bahasa</li>
+            <li>Toko souvenir & mini galeri</li>
+          </ul>
+          <button class="btn btn-sm btn-warning toggle-aktivitas" data-id="museum">Lihat Aktivitas</button>
+          <div class="aktivitas-detail" id="aktivitas-museum">
+            <ul>
+              <li>Menonton dokumenter sejarah candi</li>
+              <li>Tur interaktif dengan pemandu</li>
+              <li>Melihat relief dan miniatur struktur candi</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Taman Lumbini -->
+        <div class="destinasi-card">
+          <img src="images/lumbini.jpg" alt="Taman Lumbini" />
+          <h5>Taman Lumbini</h5>
+          <p>Taman luas dengan pepohonan rindang dan pagoda emas yang ikonik.</p>
+          <ul>
+            <li>Tempat piknik keluarga</li>
+            <li>Spot foto Instagramable</li>
+            <li>Akses ramah anak & lansia</li>
+          </ul>
+          <button class="btn btn-sm btn-warning toggle-aktivitas" data-id="lumbini">Lihat Aktivitas</button>
+          <div class="aktivitas-detail" id="aktivitas-lumbini">
+            <ul>
+              <li>Piknik dan bermain di taman</li>
+              <li>Berfoto di depan pagoda emas</li>
+              <li>Melepas burung di area ritual</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div>
+      <img src="images/candi borobudur.avif" alt="Logo Borobudur" style="width: 200px; margin: 0 auto 30px;" />
+      <h2 class="text-primary">About Us</h2>
+      <p style="max-width: 800px; margin: 20px auto; font-size: 1.1rem; line-height: 1.8;">
+  <strong>Borobudur Tourism</strong> adalah platform digital yang menyajikan informasi lengkap seputar destinasi wisata Candi Borobudur dan kawasan sekitarnya. 
+  Kami hadir untuk memudahkan wisatawan dalam merencanakan perjalanan mereka ke salah satu warisan budaya dunia yang paling ikonik.
+  <br /><br />
+  Kami percaya bahwa pengalaman wisata tidak hanya tentang berkunjung, tetapi juga memahami sejarah, budaya, serta nilai spiritual dari tempat yang dikunjungi.
+  Oleh karena itu, kami menyediakan konten informatif, fitur interaktif, serta rekomendasi aktivitas yang dapat dinikmati oleh berbagai kalangan—mulai dari pelancong solo, pasangan, hingga keluarga.
+  <br /><br />
+  Dengan desain antarmuka yang sederhana dan responsif, Borobudur Tourism berkomitmen menjadi panduan terbaik Anda dalam mengeksplorasi keajaiban Borobudur dengan cara yang menyenangkan, aman, dan mendalam.
+</p>
+      </div>
+  </section>
+
+  <section id="contact">
+    <div>
+      <h2>Contact Us</h2>
+      <p>Hubungi kami di: <strong>info@borobudur.com</strong>
+        <br> atau WhatsApp <strong>0839-1239-213</strong> <br>
+        atau Instagram kami <strong>@borobudurpark</strong></p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Borobudur Tourism. All rights reserved.
+  </footer>
+
+  <!-- JavaScript Toggle -->
+  <script>
+    document.querySelectorAll('.toggle-aktivitas').forEach(button => {
+      button.addEventListener('click', () => {
+        const id = button.getAttribute('data-id');
+        const detail = document.getElementById(`aktivitas-${id}`);
+        const visible = detail.style.display === 'block';
+        detail.style.display = visible ? 'none' : 'block';
+        button.textContent = visible ? 'Lihat Aktivitas' : 'Sembunyikan Aktivitas';
+      });
+    });
+  </script>
+
+</body>
+</html>
